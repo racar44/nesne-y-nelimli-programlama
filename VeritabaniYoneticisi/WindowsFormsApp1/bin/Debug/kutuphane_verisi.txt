@@ -1,0 +1,6 @@
+KITAP|1|Suç ve Ceza|Dostoyevski|Roman|4|3
+KITAP|2|1984|George Orwell|Bilim Kurgu|3|5
+KITAP|3|Nutuk|M. Kemal Atatürk|Tarih|5|2
+UYE|1|Ravza Acar|05551112233|ravza@ornek.com
+UYE|2|Ahmet Yılmaz|05554445566|ahmet@ornek.com
+ODUNC|1|2|1984|1|Ravza Acar|2026-11-28T11:55:12.3050496+03:00|False|
